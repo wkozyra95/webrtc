@@ -13,6 +13,7 @@ repository = "https://github.com/webrtc-rs/webrtc/tree/master/examples"
 
 
 [dev-dependencies]
+reqwest = "0.12.23"
 webrtc = { path = "../webrtc" }
 
 tokio = { version = "1.32.0", features = ["full"] }
@@ -151,3 +152,7 @@ bench = false
 name = "ice-restart"
 path = "examples/ice-restart/ice-restart.rs"
 bench = false
+
+[[example]]
+name = "whip"
+path = "examples/whip/whip.rs"
